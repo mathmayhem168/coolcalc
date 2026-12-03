@@ -53,3 +53,6 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# MacOS stuff
+.DS_Store
